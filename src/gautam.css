@@ -1,0 +1,63 @@
+.main{
+
+    text-align: center;
+    margin-left:700px;
+}
+body{
+    background-color: rgb(104, 16, 219);
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.name{
+
+    padding: 30px;
+    color: whitesmoke;
+    font-size: 30px;
+    font-weight: 700;   
+}
+button{
+color: whitesmoke;   
+background-color: rgb(255, 127, 176); 
+border-radius: 10px;
+border:none;
+outline:none;
+font-size: 20px;
+}
+
+@media(max-width:900px) {
+    .main{
+        margin-left:300px;
+        text-align: center;
+        
+
+    }
+   .name{
+        padding: 20px;
+        font-size: 20px;
+
+   } 
+button{
+    font-size: 15px;
+
+}
+    
+}
+
+@media(max-width:540px) {
+    .main{
+        margin-left:120px;
+        text-align: center;
+        
+
+    }
+   .name{
+        padding: 10px;
+        font-size: 15px;
+
+   } 
+button{
+    font-size: 15px;
+
+}
+    
+}
